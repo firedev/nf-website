@@ -4,11 +4,11 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.metadata.myvariable }}.
 
-title: nofins.com
-tagline: Freediving trains life
+title: nofins
+tagline: Mental freediving. Train life.
 email: nick@firedev.com
 instagram: nofinsfreediving
 telegram: firedev
 description: >-
-  Freediving is life. Slow down, stay calm, go deeper. Become yourself.
+  Mental freediving in Phuket. Slow down, stay calm, go deeper. Become yourself.
 
